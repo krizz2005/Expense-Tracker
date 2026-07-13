@@ -1,6 +1,6 @@
 # Personal Expense Tracker
 
-This is a full-stack Personal Expense Tracker application built using the MERN stack (MongoDB, Express, React, Node.js). It allows users to easily keep track of their daily expenses, categorize them properly, and check live analytics. The application is completely updated to handle currency transactions in Indian Rupees (₹ INR).
+This is a MERN-stack Personal Expense Tracker application built using the MERN stack (MongoDB, Express, React, Node.js). It allows users to easily keep track of their daily expenses, categorize them properly, and check live analytics.
 
 ## 🔗 Live Deployments
 
